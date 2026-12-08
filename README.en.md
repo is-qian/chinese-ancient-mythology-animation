@@ -67,7 +67,7 @@
 ## 4. Repository Structure
 
 ```text
-cn-ancient-myth-animation/
+chinese-ancient-mythology-animation/
 ├── .github/banner.svg                   # Pre-Qin bronze & cinnabar repository banner
 ├── README.md                            # Default Chinese homepage
 ├── README.en.md                         # English homepage (this file)

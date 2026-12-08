@@ -67,7 +67,7 @@
 ## 4. ディレクトリ構成
 
 ```text
-cn-ancient-myth-animation/
+chinese-ancient-mythology-animation/
 ├── .github/banner.svg                   # 青銅・朱砂基調のプロジェクトバナー
 ├── README.md                            # デフォルト中国語トップページ
 ├── README.en.md                         # 英語トップページ
