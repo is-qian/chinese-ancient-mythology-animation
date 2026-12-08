@@ -72,7 +72,7 @@
 ## 四、 仓库目录结构
 
 ```text
-china-myth-animation/
+cn-ancient-myth-animation/
 ├── .github/
 │   └── banner.svg                       # 仓库顶部先秦青铜玄红风 Banner
 ├── README.md                            # 默认中文主页
