@@ -45,7 +45,7 @@
   <text x="600" y="154" text-anchor="middle" fill="url(#goldGrad)" font-size="66" font-weight="700" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" letter-spacing="18">山海神纪</text>
 
   <!-- Subtitle -->
-  <text x="600" y="198" text-anchor="middle" fill="#D8CEBE" font-size="16" font-family="Georgia, Times New Roman, serif" letter-spacing="5">SHANHAI CHRONICLES · PANTHEON OF PRE-QIN CHINA</text>
+  <text x="600" y="198" text-anchor="middle" fill="#D8CEBE" font-size="16" font-family="Georgia, Times New Roman, serif" letter-spacing="4">SHANHAI CHRONICLES · ANIMATED MYTHOLOGY SERIES</text>
 
   <!-- Tagline -->
   <line x1="360" y1="224" x2="840" y2="224" stroke="#C89B3C" stroke-width="0.8" stroke-opacity="0.45"/>

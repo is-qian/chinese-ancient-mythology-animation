@@ -70,7 +70,7 @@
 ## 四、 仓库目录结构
 
 ```text
-shanhai-chronicles/
+shanhai-mythology-animation/
 ├── .github/
 │   └── banner.svg                       # 仓库顶部先秦青铜玄红风 Banner
 ├── README.md                            # 项目总门面、剧集地图与新对话接续指南
