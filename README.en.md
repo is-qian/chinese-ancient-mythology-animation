@@ -26,7 +26,7 @@
 
 - **Strict Pre-Qin & Han Historical Canon**: Centered on *Di Jun* and the Five Directional Emperors from *Shan Hai Jing*, preserving original totemic forms (human-faced serpents, tiger-toothed deities)—**strictly excluding Jade Emperor, Three Pure Ones, or xianxia cultivation clichés**.
 - **Character-Driven Drama Meets Playful Scholarship**: Main episodes are driven by character dialogue, conflicting motives, and dramatic acting (not pure voice-over narration), followed by a closing *Classical Lore Breakdown* comparing conflicting ancient texts.
-- **Hybrid Visual & Ritual Audio Identity**: Intros and cosmic transitions use **Warring States lacquerware & Mawangdui silk aesthetics**, while main character drama uses **Stylized-Realistic 3D PBR rendering (Arcane × UE5)** with raw hemp, beast-fur, and oxidized bronze; scored with **Bianzhong bells, stone Qing, clay Xun, bone flutes, war drums, and shamanic chants**.
+- **Hybrid Visual & Ritual Audio Identity**: Intros and cosmic transitions use **Warring States lacquerware & Mawangdui silk aesthetics**, while main character drama uses **Photorealistic 3D CGI (Black Myth / feature-film VFX quality)** with raw hemp, beast-hide, and oxidized bronze; scored with **Bianzhong bells, stone Qing, clay Xun, bone flutes, war drums, and shamanic chants**.
 - **Cross-Session AI Continuity Workflow**: All lore bibles, prompts, and per-episode folders are structured so any new AI conversation can seamlessly resume production.
 
 ---
@@ -83,7 +83,7 @@ chinese-ancient-mythology-animation/
 ├── 06_单集制作与成片生成指南.md           # 5-stage episode production SOP
 ├── assets_ref/                          # Locked visual benchmark references
 │   ├── style_A_zhulong_ref.jpg          # Intros/transitions (Style A lacquer epic)
-│   └── drama_3d_A_ref.jpg               # Main character drama (3D Route A stylized PBR)
+│   └── drama_3d_B_ref.jpg               # Main character drama (3D Route B photorealistic CGI)
 └── episodes/                            # Dedicated folders for S01E01 ~ S01E08
 ```
 
