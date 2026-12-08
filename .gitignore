@@ -1,0 +1,34 @@
+# Operating System & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Heavy Media Assets (keep scripts/prompts in Git, ignore large rendered binaries)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.aac
+*.psd
+*.aep
+*.prproj
+*.drp
+
+# Optional local large generated assets folders (uncomment or keep structured)
+episodes/**/assets/videos/
+episodes/**/assets/audio/
+episodes/**/assets/renders/
+
+# Temporary / Scratch files
+*.tmp
+*.bak
+.env
