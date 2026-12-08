@@ -33,8 +33,12 @@
 * **中文生图提示词后缀（即梦 / 可灵 / 国产大模型）**：
   `战国漆器玄黑朱砂撞色融合马王堆汉墓帛画构图，硬朗粗黑墨线外轮廓与强戏剧明暗对比厚涂史诗质感，玄墨黑与朱砂红主色调配古金辉光和石青薄雾，商周青铜饕餮纹细节，16:9宽屏宏大过场构图，去仙侠风，无现代光滑美型网红脸`
 
-### 2. 正剧人物剧情主画风锚点（⏳ 待重新选定）
-* **适用范围**：【山海正剧】中角色对话、表情特写、动作冲突戏。待从“硬派赛璐珞 / 水墨淡彩 / 精简半厚涂”中选定并生成测试图后补充固化。
+### 2. 正剧人物剧情主画风锚点（3D 路线 A 已定版 · 基准图 `assets_ref/drama_3d_A_ref.jpg`）
+* **适用范围**：【山海正剧】全部角色对白、面部情绪演技、近景交锋与连续动作戏。
+* **English Prompt Suffix (MJ / Flux / Kling / Runway)**:
+  `Cinematic 16:9 stylized-realistic 3D animated film still (Arcane sculpted aesthetics meets Unreal Engine 5 Black Myth PBR rendering), weathered realistic skin texture, readable expressive eyes and natural lip-sync facial planes, primitive pre-Qin woven raw hemp, stitched beast-fur and hammered oxidized bronze ornaments, obsidian (#12100E), cinnabar red (#B83B2A), antique gold (#C89B3C) and azurite blue (#2B5B6C) palette, volumetric atmospheric fog, dramatic rim lighting, NO 2D cartoon outlines, NO xianxia silk robes, NO text --ar 16:9`
+* **中文生图提示词后缀（即梦 / 可灵 / 国产大模型）**：
+  `电影级风格化写实3D动画剧照（融合《双城之战》雕塑质感与虚幻5 PBR渲染），人物面部皮肤真实带风霜肌理、眉眼情绪与口型清晰生动，身着先秦粗麻编织、缝制兽皮、骨笄与氧化青铜饰件，玄墨黑、朱砂红、古金与石青配色，体积山岚雾气与电影级冷暖逆光，16:9宽屏，去仙侠风，无2D卡通描边，无文字`
 
 ### 3. 科普图解/拆解局风锚点（Mode B: Lore Breakdown / 2D Infographic）
 * **English Prompt Suffix**:
@@ -44,10 +48,10 @@
 
 ---
 
-## 三、 角色三视图 & 定妆照生成模板
+## 三、 角色三视图 & 定妆照生成模板（适配 3D 路线 A）
 
 ```text
-[角色名称] character design sheet, front view, side view, back view, [根据《山海经》原文的外貌描述：如 human face with massive serpent body, glowing crimson scales, bronze ritual ornaments], [派系色彩：如 obsidian black and cinnabar red], wearing primitive pre-Qin hemp and beast-fur armor with bronze taotie motifs, solemn ancient deity aura, rough hand-painted 2D animation concept art, neutral dark parchment background --ar 16:9
+[角色名称] 3D stylized-realistic character turnaround sheet, front view, side view, back view, [根据《山海经》原文的外貌描述：如 rugged ancient East Asian deity with weathered realistic skin, messy hair tied with bone pin / or human face with glowing crimson serpent body], [派系色彩：如 cinnabar red and antique gold], wearing primitive pre-Qin woven raw hemp, stitched wolf-fur and hammered oxidized bronze taotie ornaments, Arcane meets UE5 Black Myth PBR 3D character render, neutral dark stone studio background, rim lighting, NO xianxia, NO 2D outlines --ar 16:9
 ```
 
 ---
