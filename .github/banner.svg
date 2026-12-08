@@ -38,16 +38,16 @@
   <path d="M 1182 268 L 1148 268 L 1148 302" fill="none" stroke="#B83B2A" stroke-width="2"/>
 
   <!-- Cinnabar Seal Stamp -->
-  <rect x="572" y="48" width="56" height="22" rx="2" fill="#B83B2A" fill-opacity="0.9"/>
-  <text x="600" y="63" text-anchor="middle" fill="#F5ECD7" font-size="12" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, serif" letter-spacing="2">先秦史观</text>
+  <rect x="556" y="44" width="88" height="22" rx="2" fill="#B83B2A" fill-opacity="0.9"/>
+  <text x="600" y="59" text-anchor="middle" fill="#F5ECD7" font-size="12" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, serif" letter-spacing="2">先秦古史观</text>
 
   <!-- Main Title -->
-  <text x="600" y="154" text-anchor="middle" fill="url(#goldGrad)" font-size="66" font-weight="700" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" letter-spacing="18">山海神纪</text>
+  <text x="600" y="148" text-anchor="middle" fill="url(#goldGrad)" font-size="56" font-weight="700" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" letter-spacing="10">中国古神话动画</text>
 
   <!-- Subtitle -->
-  <text x="600" y="198" text-anchor="middle" fill="#D8CEBE" font-size="16" font-family="Georgia, Times New Roman, serif" letter-spacing="4">SHANHAI CHRONICLES · ANIMATED MYTHOLOGY SERIES</text>
+  <text x="600" y="192" text-anchor="middle" fill="#D8CEBE" font-size="15" font-family="Georgia, Times New Roman, serif" letter-spacing="3.5">CHINESE ANCIENT MYTHOLOGY ANIMATION · SHANHAI CHRONICLES</text>
 
   <!-- Tagline -->
-  <line x1="360" y1="224" x2="840" y2="224" stroke="#C89B3C" stroke-width="0.8" stroke-opacity="0.45"/>
-  <text x="600" y="256" text-anchor="middle" fill="#9E9484" font-size="14" font-family="Noto Serif SC, PingFang SC, Microsoft YaHei, sans-serif" letter-spacing="2">以《山海经》《诗经》《楚辞》《淮南子》为骨 · 16:9 远古神话编年史动画企划</text>
+  <line x1="340" y1="220" x2="860" y2="220" stroke="#C89B3C" stroke-width="0.8" stroke-opacity="0.45"/>
+  <text x="600" y="254" text-anchor="middle" fill="#9E9484" font-size="14" font-family="Noto Serif SC, PingFang SC, Microsoft YaHei, sans-serif" letter-spacing="2">以《山海经》《诗经》《楚辞》《淮南子》为骨 · 16:9 横屏编年史动画企划</text>
 </svg>

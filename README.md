@@ -1,8 +1,10 @@
 <div align="center">
 
-![山海神纪 Banner](.github/banner.svg)
+![中国古神话动画 Banner](.github/banner.svg)
 
-# 山海神纪 · ShanHai Chronicles
+**语言 / Language / 言語**：**简体中文** · [English](README.en.md) · [日本語](README.ja.md)
+
+# 中国古神话动画 ·《山海神纪》
 
 **中国远古先秦神话编年史动画企划（16:9 横屏 · 单集 12~20 分钟）**
 
@@ -20,7 +22,7 @@
 
 ---
 
-## 一、 核心特色（Why ShanHai Chronicles?）
+## 一、 核心特色
 
 - **严格先秦两汉史观**：以《山海经》帝俊与五方天帝为主轴，保留“人面蛇身、豹尾虎齿”的原始图腾神格，**拒绝玉帝、三清、鸿钧与御剑修仙**。
 - **史诗与考据并重**：正剧演活古籍留白，每集片尾设【古籍拆解局】，用冷幽默对比不同典籍矛盾记载（如《山海经》与《庄子》里不同的浑沌、夸父的双重结局）。
@@ -70,10 +72,12 @@
 ## 四、 仓库目录结构
 
 ```text
-shanhai-mythology-animation/
+chinese-ancient-mythology-animation/
 ├── .github/
 │   └── banner.svg                       # 仓库顶部先秦青铜玄红风 Banner
-├── README.md                            # 项目总门面、剧集地图与新对话接续指南
+├── README.md                            # 默认中文主页
+├── README.en.md                         # 英文主页 (English Homepage)
+├── README.ja.md                         # 日文主页 (日本語ホームページ)
 ├── PROGRESS.md                          # 全项目进度看板、决策记录与会话交接日志
 ├── LICENSE                              # CC BY-NC-SA 4.0 协议
 ├── .gitignore                           # 忽略本地大体积音视频渲染文件与系统临时文件
