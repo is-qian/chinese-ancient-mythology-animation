@@ -8,29 +8,29 @@
 
 ### 1. 单集完整剧本扩写提示词（供 AI 编剧使用）
 ```text
-你正在担任先秦远古神话编年史动画《山海神纪》的主笔编剧。
+你正在担任先秦远古神话编年史动画《中国古神话动画 · 山海神纪》的主笔编剧。
 【硬性约束】
 1. 必须先遵循项目根目录《02_权威史观与文献考据圣经.md》与《03_全系列神谱关系图谱.md》：严禁出现鸿钧、三清、玉帝、王母娘娘、法宝修仙等明清/网文概念。
-2. 规格为横屏 16:9，单集目标时长 15~18 分钟，总旁白+台词控制在 2300~2800 字之间。
-3. 严格按四段式输出：
-   - 【天问引子】(00:00-01:30，约180字)：用《天问》或《山海经》原句冷开场；
-   - 【神谱坐标】(01:30-04:00，约450字)：用清晰有趣的语言交代派系关系并排雷常见误区；
-   - 【山海正剧】(04:00-14:00，约1400字)：分幕戏剧化演绎，标注[画面提示]、[音效]、[印章UI]；
-   - 【古籍拆解局】(14:00-17:30，约450字)：对比不同古籍矛盾记载或文物考据，点亮神谱并抛出下集悬念。
-4. 现在请根据《episodes/本集目录/01_大纲与考据笔记.md》，输出完整可配音的剧本。
+2. 规格为横屏 16:9，单集目标时长 15~18 分钟，总字数（含对白与必要旁白）控制在 2300~2800 字之间。
+3. 【核心叙事铁律：人物剧情主导，禁止通场说书！】
+   - 开篇【天问引子】(00:00-01:00，约140字) 与【神谱坐标】(01:00-03:00，约340字) 用简洁旁白+图解迅速交待背景与神系位置；
+   - 主体【山海正剧】(03:00-14:30，约1600字) 必须以“具体角色、人物性格动机、多角色对白冲突、动作戏与命运抉择”为核心驱动，旁白只能极简客串时空过场，严禁写成从头念到尾的有声科普书！
+   - 片尾【古籍拆解局】(14:30-17:00，约380字) 作为片尾趣味彩蛋对比古籍版本差异，点亮神谱并抛出下集悬念。
+4. 剧本格式须明确区分【旁白】、【角色名（情绪/动作）：台词】、以及 [画面提示]、[音效]、[青铜印章UI]。
+5. 现在请根据《episodes/本集目录/01_大纲与考据笔记.md》，输出完整可配音的剧本。
 ```
 
 ---
 
 ## 二、 视觉生图统一风格前缀（AI Image / Video Style Anchor）
 
-在使用 Midjourney / Flux / 即梦 / 可灵 等工具生成**正剧画面**或**神谱图解**时，必须复制以下基础锚点词：
+在使用 Midjourney / Flux / 即梦 / 可灵 等工具生成**背景介绍、过场与正剧画面**或**神谱图解**时，必须复制以下已定版基础锚点词（参考基准图 `assets_ref/style_A_zhulong_ref.jpg`）：
 
-### 1. 正剧史诗风锚点（Mode A: Epic Mythic Animation）
+### 1. 已定版主画风锚点（方案 A｜战国漆画 × 硬派厚涂史诗风）
 * **English Prompt Suffix (MJ / Flux / Runway / Kling)**:
-  `Ancient pre-Qin Chinese mythology animation film style, inspired by Mawangdui Han dynasty silk painting and Warring States lacquerware, bronze-age taotie engraving textures, dramatic chiaroscuro lighting, rich obsidian black, cinnabar red, mineral azurite blue and antique gold palette, monumental cosmic scale, rugged 2D hand-painted cel shading, cinematic 16:9 widescreen composition, NO xianxia, NO modern anime glossy skin --ar 16:9`
+  `Warring States lacquerware and Mawangdui Han silk painting aesthetics fused with dramatic chiaroscuro 2D cel-shaded epic animation style, rugged bold black ink outlines, obsidian black (#12100E), cinnabar red (#B83B2A), antique gold (#C89B3C), subtle azurite mist (#2B5B6C), bronze taotie engraving details, cinematic 16:9 widescreen composition, NO xianxia, NO modern anime glossy skin --ar 16:9`
 * **中文生图提示词后缀（即梦 / 可灵 / 国产大模型）**：
-  `先秦远古神话史诗动画电影质感，融合马王堆汉墓帛画神韵、战国漆器玄黑朱砂撞色与商周青铜饕餮纹肌理，硬朗手绘厚涂2D动画光影，矿物石青与鎏金点缀，宏大原始图腾压迫感，16:9宽屏电影构图，去仙侠风，无现代光滑美型网红脸`
+  `战国漆器玄黑朱砂撞色融合马王堆汉墓帛画构图，硬朗粗黑墨线外轮廓与强戏剧明暗对比厚涂2D史诗动画电影感，玄墨黑与朱砂红主色调配古金辉光和石青薄雾，商周青铜饕餮纹细节，16:9宽屏电影构图，去仙侠风，无现代光滑美型网红脸`
 
 ### 2. 科普图解/拆解局风锚点（Mode B: Lore Breakdown / 2D Infographic）
 * **English Prompt Suffix**:
