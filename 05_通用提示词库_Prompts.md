@@ -24,15 +24,19 @@
 
 ## 二、 视觉生图统一风格前缀（AI Image / Video Style Anchor）
 
-在使用 Midjourney / Flux / 即梦 / 可灵 等工具生成**背景介绍、过场与正剧画面**或**神谱图解**时，必须复制以下已定版基础锚点词（参考基准图 `assets_ref/style_A_zhulong_ref.jpg`）：
+在使用 Midjourney / Flux / 即梦 / 可灵 等工具生成画面时，按不同段落分工选用锚点词：
 
-### 1. 已定版主画风锚点（方案 A｜战国漆画 × 硬派厚涂史诗风）
+### 1. 背景介绍与宏观过场锚点（方案 A 已定版 · 基准图 `assets_ref/style_A_zhulong_ref.jpg`）
+* **适用范围**：每集开篇【天问引子】、时空大跨度过场、宏观天地异象定帧（**不用于日常人物对白戏**）。
 * **English Prompt Suffix (MJ / Flux / Runway / Kling)**:
-  `Warring States lacquerware and Mawangdui Han silk painting aesthetics fused with dramatic chiaroscuro 2D cel-shaded epic animation style, rugged bold black ink outlines, obsidian black (#12100E), cinnabar red (#B83B2A), antique gold (#C89B3C), subtle azurite mist (#2B5B6C), bronze taotie engraving details, cinematic 16:9 widescreen composition, NO xianxia, NO modern anime glossy skin --ar 16:9`
+  `Warring States lacquerware and Mawangdui Han silk painting aesthetics fused with dramatic chiaroscuro 2D epic illustration style, rugged bold black ink outlines, obsidian black (#12100E), cinnabar red (#B83B2A), antique gold (#C89B3C), subtle azurite mist (#2B5B6C), bronze taotie engraving details, cinematic 16:9 widescreen composition, NO xianxia, NO modern anime glossy skin --ar 16:9`
 * **中文生图提示词后缀（即梦 / 可灵 / 国产大模型）**：
-  `战国漆器玄黑朱砂撞色融合马王堆汉墓帛画构图，硬朗粗黑墨线外轮廓与强戏剧明暗对比厚涂2D史诗动画电影感，玄墨黑与朱砂红主色调配古金辉光和石青薄雾，商周青铜饕餮纹细节，16:9宽屏电影构图，去仙侠风，无现代光滑美型网红脸`
+  `战国漆器玄黑朱砂撞色融合马王堆汉墓帛画构图，硬朗粗黑墨线外轮廓与强戏剧明暗对比厚涂史诗质感，玄墨黑与朱砂红主色调配古金辉光和石青薄雾，商周青铜饕餮纹细节，16:9宽屏宏大过场构图，去仙侠风，无现代光滑美型网红脸`
 
-### 2. 科普图解/拆解局风锚点（Mode B: Lore Breakdown / 2D Infographic）
+### 2. 正剧人物剧情主画风锚点（⏳ 待重新选定）
+* **适用范围**：【山海正剧】中角色对话、表情特写、动作冲突戏。待从“硬派赛璐珞 / 水墨淡彩 / 精简半厚涂”中选定并生成测试图后补充固化。
+
+### 3. 科普图解/拆解局风锚点（Mode B: Lore Breakdown / 2D Infographic）
 * **English Prompt Suffix**:
   `2D flat motion-graphic illustration on aged dark bronze and hemp scroll background, Han dynasty stone relief engraving lines mixed with cute stylized ancient totem icons, cinnabar red seal stamps, clean minimalist educational visual, 16:9 --ar 16:9`
 * **中文生图提示词后缀**：
