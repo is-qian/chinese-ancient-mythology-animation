@@ -37,7 +37,7 @@
 
 | Ep | Title | Core Deities & Factions | Primary Texts | Status |
 | :---: | :--- | :--- | :--- | :---: |
-| **EP01** | [A World Before Pangu: Hundun & Zhulong](episodes/S01E01_没有盘古的世界_混沌与烛龙/README.md) | Hundun (Di Jiang) · Zhulong · Shu & Hu | *Shan Hai Jing*, *Zhuangzi*, *Tianwen* | 🟨 Outline Ready |
+| **EP01** | [A World Before Pangu: Hundun & Zhulong](episodes/S01E01_没有盘古的世界_混沌与烛龙/README.md) | Hundun (Di Jiang) · Zhulong · Shu & Hu | *Shan Hai Jing*, *Zhuangzi*, *Tianwen* | 🟪 Script & Storyboard Ready |
 | **EP02** | [The Serpent Mother: Nüwa & the Ten Spirits](episodes/S01E02_蛇身母神_女娲造人与十神之肠/README.md) | Nüwa · Fuxi · Thunder God | *Shan Hai Jing*, *Fengsu Tongyi* | 🟨 Outline Ready |
 | **EP03** | [The Forgotten Sky Emperor: Di Jun, Sun & Moon](episodes/S01E03_被遗忘的天帝_帝俊与日月之母/README.md) | Di Jun · Xihe · Changxi · Ten Suns | *Shan Hai Jing* | 🟨 Outline Ready |
 | **EP04** | [The Five-Direction Compass: Five Emperors](episodes/S01E04_五方罗盘_炎黄与五方天帝/README.md) | Taihao · Yan Di · Huang Di · Shaohao · Zhuanxu | *Liji*, *Huainanzi*, *Zuo Zhuan* | 🟨 Outline Ready |
@@ -84,6 +84,7 @@ chinese-ancient-mythology-animation/
 ├── assets_ref/                          # Locked visual benchmark references
 │   ├── style_A_zhulong_ref.jpg          # Intros/transitions (Style A lacquer epic)
 │   └── drama_3d_B_ref.jpg               # Main character drama (3D Route B photorealistic CGI)
+├── characters/                          # Shared character vault across seasons (true-form A + humanoid B per character)
 └── episodes/                            # Dedicated folders for S01E01 ~ S01E08
 ```
 

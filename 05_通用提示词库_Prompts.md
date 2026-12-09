@@ -48,10 +48,18 @@
 
 ---
 
-## 三、 角色三视图 & 定妆照生成模板（适配 3D 路线 B）
+## 三、 角色设定图与三视图模板（“6 视图”双三视图标准）
 
+> **角色图鉴规则**：需要“过场神祇真身 ⇄ 正剧化形演戏”切换的核心神祇（如倏、忽、烛龙、女娲、伏羲、句芒、西王母等），**每位需制作 2 张三视图（正/侧/背 × 2 = 共 6 个视角）**；仅以单一形态登场的角色（如全程无面神兽的**帝江**、人类英雄**夸父/大羿**）制作 **1 张三视图（3 个视角）** 即可。
+
+### 1. 真身异相三视图模板（A 版 · 用于过场/介绍/显圣 · 3 个视角）
 ```text
-[角色名称] photorealistic 3D CGI character turnaround sheet, front view, side view, back view, [根据《山海经》原文的外貌描述：如 hyper-realistic ancient East Asian warrior deity with weathered skin pores, hair tied with bone and bronze pins / or glowing fleshy-crimson four-winged six-legged creature], [派系色彩：如 crimson and antique gold], wearing primitive pre-Qin raw hemp, stitched beast-hide armor and oxidized bronze taotie collar ornaments, Black Myth Wukong 8k PBR CGI render, neutral dark stone studio background, natural rim lighting, NO xianxia, NO cartoon outlines --ar 16:9
+[角色名称] ancient mythic true-form turnaround sheet strictly following Shan Hai Jing, showing front view, side view, and back view on a dark obsidian-slate studio background, [《山海经》原始异征：如 colossal legless crimson serpent body with solemn human face / human face with avian body wearing two green serpents as earrings / six-legged four-winged faceless creature], [方案 A 战国漆画风 或 3D 巨神写实风], monumental sacred scale, NO xianxia, NO text --ar 16:9
+```
+
+### 2. 正剧化形 3D 三视图模板（B 版 · 用于 3D 路线 B 剧情对白戏 · 3 个视角）
+```text
+[角色名称] photorealistic 3D CGI character turnaround sheet (humanoid manifestation for drama scenes), showing front view, side view, and back view on a neutral dark slate studio background, [东亚先秦人形外貌与年龄气质], [保留的神格信物/异征线索：如 oxidized bronze serpent earrings / glowing amber-gold eyes / bronze taotie crown], [派系色彩：如 crimson and antique gold], wearing primitive pre-Qin raw hemp, stitched beast-hide armor and oxidized bronze ornaments, Black Myth Wukong 8k PBR CGI render, natural rim lighting, NO xianxia, NO cartoon outlines --ar 16:9
 ```
 
 ---
