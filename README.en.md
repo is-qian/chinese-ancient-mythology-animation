@@ -82,7 +82,7 @@ chinese-ancient-mythology-animation/
 ├── 05_通用提示词库_Prompts.md             # Script, character, shot & music AI prompts
 ├── 06_单集制作与成片生成指南.md           # 5-stage episode production SOP
 ├── assets_ref/                          # Locked visual benchmark references
-│   ├── style_A_zhulong_ref.jpg          # Intros/transitions (Style A lacquer epic)
+│   ├── 漆画风格图.jpg                   # Intros/transitions style reference (Style A lacquer epic)
 │   └── drama_3d_B_ref.jpg               # Main character drama (3D Route B photorealistic CGI)
 ├── characters/                          # Shared character vault across seasons (true-form A + humanoid B per character)
 └── episodes/                            # Dedicated folders for S01E01 ~ S01E08

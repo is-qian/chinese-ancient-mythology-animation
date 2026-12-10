@@ -82,7 +82,7 @@ chinese-ancient-mythology-animation/
 ├── 05_通用提示词库_Prompts.md             # 脚本・キャラクター・絵コンテ・音楽用プロンプト集
 ├── 06_单集制作与成片生成指南.md           # 各話制作5段階 SOP
 ├── assets_ref/                          # ビジュアル基準リファレンス画像
-│   ├── style_A_zhulong_ref.jpg          # 導入・場面転換用（戦国漆画風）
+│   ├── 漆画风格图.jpg                   # 導入・場面転換の画風基準図（戦国漆画風）
 │   └── drama_3d_B_ref.jpg               # 本編ドラマ用（3D ルート B フォトリアル CG）
 ├── characters/                          # 全話共通キャラクター設定ライブラリ（A真身＋B人形を人物別に管理）
 └── episodes/                            # 第1期（S01E01〜S01E08）各話専用フォルダ
