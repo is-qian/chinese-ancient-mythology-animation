@@ -28,12 +28,13 @@
 
 在使用 Midjourney / Flux / 即梦 / 可灵 等工具生成画面时，按不同段落分工选用锚点词：
 
-### 1. 背景介绍与宏观过场锚点（方案 A 已定版 · 基准图 `assets_ref/style_A_zhulong_ref.jpg`）
-* **适用范围**：每集开篇【天问引子】、时空大跨度过场、宏观天地异象定帧（**不用于日常人物对白戏**）。
-* **English Prompt Suffix (MJ / Flux / Runway / Kling)**:
-  `Warring States lacquerware and Mawangdui Han silk painting aesthetics fused with dramatic chiaroscuro 2D epic illustration style, rugged bold black ink outlines, obsidian black (#12100E), cinnabar red (#B83B2A), antique gold (#C89B3C), subtle azurite mist (#2B5B6C), bronze taotie engraving details, cinematic 16:9 widescreen composition, NO xianxia, NO modern anime glossy skin --ar 16:9`
-* **中文生图提示词后缀（即梦 / 可灵 / 国产大模型）**：
-  `战国漆器玄黑朱砂撞色融合马王堆汉墓帛画构图，硬朗粗黑墨线外轮廓与强戏剧明暗对比厚涂史诗质感，玄墨黑与朱砂红主色调配古金辉光和石青薄雾，商周青铜饕餮纹细节，16:9宽屏宏大过场构图，去仙侠风，无现代光滑美型网红脸`
+### 1. 首尾动态漆画与宏观过场锚点（方案 A 已定版 · 基准图 `assets_ref/漆画风格图.jpg`）
+* **适用范围**：每集开篇【漆画引子】、时空大跨度过场、片尾承上启下悬念收尾（**不用于正剧日常人物对白戏与核心 3D 高潮**）。
+* **核心原则**：借战国漆画的**色卡、粗墨线与厚涂画风**搭出**有三维纵深、三层视差与全动态神兽表演的 2.5D/2D 流动神话电影**，严禁生成平面黑漆木板、装饰画框或静态贴片 PPT。
+* **English Prompt Suffix (MJ / Flux / Runway / Kling / Seedance)**:
+  `Dynamic 2.5D Chinese mythological animated cinema rendered in Warring States lacquer palette and thick bold-ink painterly brushwork (NOT a flat lacquer board or static museum plaque), rich multi-layered parallax spatial depth with jagged obsidian mountain peaks (#12100E), rolling cinnabar-red (#B83B2A), antique-gold (#C89B3C) and azurite (#2B5B6C) cloud seas, sweeping foreground stylized clouds rushing past the lens, expressive full-body creature animation with dynamic wind fire and frost trails, dramatic volumetric chiaroscuro lighting, fluid cinematic tracking camera movement, 24fps, 16:9, NO flat black wooden board, NO decorative frame or border, NO static turnaround A-pose, NO pasted emblem cutout, NO slideshow fade-in, NO cute characters, NO xianxia, NO modern anime gloss, NO text --ar 16:9`
+* **中文生图/视频提示词后缀（即梦 / 可灵 / 国产大模型）**：
+  `动态二维厚涂电影级中国远古神话动画，融合战国漆画玄黑/朱砂/古金/石青高反差撞色与粗黑硬朗墨线厚涂光影；强三维空间纵深与多层视差运镜（前景描金朱砂祥云高速掠镜、中景神兽全动态奔袭振翅与风火霜雪气流轨迹、远景层叠玄黑山峦与翻涌云海），强烈戏剧体光与流畅穿云跟拍运镜，16:9宽屏电影质感；严禁做成平面黑漆木板、严禁四周边框纹饰、严禁三视图站桩贴纸排排站、严禁静态徽章淡入，去仙侠风，无现代光滑美型网红脸，无文字`
 
 ### 2. 正剧人物剧情主画风锚点（3D 路线 B 已定版 · 基准图 `assets_ref/drama_3d_B_ref.jpg`）
 * **适用范围**：【山海正剧】全部角色对白、面部微表情演技、近景交锋与连续动作戏。
