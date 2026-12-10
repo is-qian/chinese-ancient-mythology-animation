@@ -6,10 +6,10 @@
 
 # Chinese Ancient Mythology Animation · ShanHai Chronicles
 
-**A Pre-Qin Chinese Mythology Animated Series Project (16:9 Widescreen · 12–20 min/episode)**
+**A Pre-Qin Chinese Mythology Prestige Drama Project (16:9 Widescreen · 15–20 min/episode)**
 
 ![Format](https://img.shields.io/badge/Format-16%3A9%20Widescreen-C89B3C?style=flat-square)
-![Runtime](https://img.shields.io/badge/Runtime-12~20%20min%2Fep-B83B2A?style=flat-square)
+![Runtime](https://img.shields.io/badge/Runtime-15~20%20min%2Fep-B83B2A?style=flat-square)
 ![Sources](https://img.shields.io/badge/Sources-ShanHaiJing%20%C2%B7%20ShiJing%20%C2%B7%20ChuCi%20%C2%B7%20Huainanzi-2B5B6C?style=flat-square)
 ![Season 1](https://img.shields.io/badge/Season%201-Pre--Production%20(8%20Eps)-4A6B4E?style=flat-square)
 ![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-555555?style=flat-square)
@@ -18,14 +18,14 @@
 
 ---
 
-> **Core Vision**: Stripping away Ming/Qing Taoist *Investiture of the Gods* reinterpretations and modern cultivation tropes, this animated series returns directly to authoritative pre-Qin and Han classical texts—***Shan Hai Jing* (Classic of Mountains and Seas), *Shi Jing* (Book of Songs), *Chu Ci* (Songs of Chu), and *Huainanzi***. Inspired by the mythic drama and clear pantheon storytelling of Greek mythology animations, each episode follows a **4-part structure** (*Tianwen Prologue → Pantheon Map → Main Mythic Drama → Classical Lore Breakdown*) to restore the primal majesty, totemic mystery, and tragic order of ancient Chinese deities.
+> **Core Vision**: Stripping away Ming/Qing Taoist *Investiture of the Gods* reinterpretations and modern cultivation tropes, this animated series returns directly to authoritative pre-Qin and Han classical texts—***Shan Hai Jing* (Classic of Mountains and Seas), *Shi Jing* (Book of Songs), *Chu Ci* (Songs of Chu), and *Huainanzi***. Inspired by the mythic drama and clear pantheon storytelling of Greek mythology animations, each episode combines a *Tianwen Prologue*, character-driven mythic drama, and a closing *Classical Lore Review*; pantheon maps appear only where the drama needs them.
 
 ---
 
 ## 1. Key Highlights
 
 - **Strict Pre-Qin & Han Historical Canon**: Centered on *Di Jun* and the Five Directional Emperors from *Shan Hai Jing*, preserving original totemic forms (human-faced serpents, tiger-toothed deities)—**strictly excluding Jade Emperor, Three Pure Ones, or xianxia cultivation clichés**.
-- **Character-Driven Drama Meets Playful Scholarship**: Main episodes are driven by character dialogue, conflicting motives, and dramatic acting (not pure voice-over narration), followed by a closing *Classical Lore Breakdown* comparing conflicting ancient texts.
+- **Character-Driven Drama Meets Rigorous Scholarship**: Main episodes are driven by character dialogue, conflicting motives, and dramatic acting (not pure voice-over narration), followed by a restrained closing *Classical Lore Review* distinguishing source texts, later interpretations, and dramatic adaptation.
 - **Hybrid Visual & Ritual Audio Identity**: Intros and cosmic transitions use **Warring States lacquerware & Mawangdui silk aesthetics**, while main character drama uses **Photorealistic 3D CGI (Black Myth / feature-film VFX quality)** with raw hemp, beast-hide, and oxidized bronze; scored with **Bianzhong bells, stone Qing, clay Xun, bone flutes, war drums, and shamanic chants**.
 - **Cross-Session AI Continuity Workflow**: All lore bibles, prompts, and per-episode folders are structured so any new AI conversation can seamlessly resume production.
 

@@ -6,10 +6,10 @@
 
 # 中国古神話アニメ・『山海神紀』
 
-**中国先秦古代神話編年史アニメーション企画（16:9 横画面 · 各話 12〜20 分）**
+**中国先秦古代神話プレステージドラマ企画（16:9 横画面 · 各話 15〜20 分）**
 
 ![Format](https://img.shields.io/badge/Format-16%3A9%20Widescreen-C89B3C?style=flat-square)
-![Runtime](https://img.shields.io/badge/Runtime-12~20%20min%2Fep-B83B2A?style=flat-square)
+![Runtime](https://img.shields.io/badge/Runtime-15~20%20min%2Fep-B83B2A?style=flat-square)
 ![Sources](https://img.shields.io/badge/Sources-%E5%B1%B1%E6%B5%B7%E7%B5%8C%20%C2%B7%20%E8%A9%A9%E7%B5%8C%20%C2%B7%20%E6%A5%9A%E8%BE%9E%20%C2%B7%20%E6%B7%AE%E5%8D%97%E5%AD%90-2B5B6C?style=flat-square)
 ![Season 1](https://img.shields.io/badge/Season%201-Pre--Production%20(8%20Eps)-4A6B4E?style=flat-square)
 ![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-555555?style=flat-square)

@@ -1,6 +1,6 @@
 # 通用提示词库（Prompts Library）
 
-> **用途**：确保在不同时间、不同对话轮次、不同集数中生成的剧本、考据段子、AI 绘画（Midjourney / Flux / 即梦 / 可灵）与分镜，保持**绝对一致的文风、画风与神谱设定**。
+> **用途**：确保在不同时间、不同对话轮次、不同集数中生成的剧本、文献考辨、AI 绘画（Midjourney / Flux / 即梦 / 可灵）与分镜，保持**一致的文风、画风与神谱设定**。
 
 ---
 
@@ -11,11 +11,12 @@
 你正在担任先秦远古神话编年史动画《中国古神话动画 · 山海神纪》的主笔编剧。
 【硬性约束】
 1. 必须先遵循项目根目录《02_权威史观与文献考据圣经.md》与《03_全系列神谱关系图谱.md》：严禁出现鸿钧、三清、玉帝、王母娘娘、法宝修仙等明清/网文概念。
-2. 规格为横屏 16:9，单集目标时长 15~18 分钟，总字数（含对白与必要旁白）控制在 2300~2800 字之间。
+2. 规格为横屏 16:9，单集目标时长 15~20 分钟；字数服从表演与节奏，不用重复对白、空镜或慢动作凑时长。
 3. 【核心叙事铁律：人物剧情主导，禁止通场说书！】
-   - 开篇【天问引子】(00:00-01:00，约140字) 与【神谱坐标】(01:00-03:00，约340字) 用简洁旁白+图解迅速交待背景与神系位置；
-   - 主体【山海正剧】(03:00-14:30，约1600字) 必须以“具体角色、人物性格动机、多角色对白冲突、动作戏与命运抉择”为核心驱动，旁白只能极简客串时空过场，严禁写成从头念到尾的有声科普书！
-   - 片尾【古籍拆解局】(14:30-17:00，约380字) 作为片尾趣味彩蛋对比古籍版本差异，点亮神谱并抛出下集悬念。
+   - 开篇【天问引子】以写实世界与极简原句建立悬念；【神谱坐标】只保留理解剧情所必需的信息，也可集中到片尾，不得为授课打断正片。
+   - 主体【山海正剧】必须以具体角色、动机、对白冲突、动作戏与命运抉择驱动，正片宏观奇观同样采用写实 3D CG，严禁从头念到尾。
+   - 片尾【古籍考辨与神谱】用 60~90 秒严肃说明版本差异、文献年代和重构边界；下集情绪钩子应在正片结尾完成。
+   - 旁白和考辨不使用综艺化欢迎语、俏皮吐槽或 Q 版演绎；幽默只来自人物性格。
 4. 剧本格式须明确区分【旁白】、【角色名（情绪/动作）：台词】、以及 [画面提示]、[音效]、[青铜印章UI]。
 5. 现在请根据《episodes/本集目录/01_大纲与考据笔记.md》，输出完整可配音的剧本。
 ```
@@ -40,11 +41,11 @@
 * **中文生图提示词后缀（即梦 / 可灵 / 国产大模型）**：
   `电影级超写实3DCG动画剧照（《黑神话：悟空》CG过场级质感），高度写实的皮肤毛孔与风霜肌理、发丝分明，身着先秦暗朱砂色粗麻、缝制兽皮战衣、骨笄与氧化青铜项圈饰件，玄墨黑、朱砂红、古金与靛蓝石青配色，自然散射光与体积山岚雾气，变形宽银幕电影景深，16:9画幅，去仙侠风，无卡通描边，无文字`
 
-### 3. 科普图解/拆解局风锚点（Mode B: Lore Breakdown / 2D Infographic）
+### 3. 神谱与古籍考辨锚点（Mode B: Archival Lore / 2D Infographic）
 * **English Prompt Suffix**:
-  `2D flat motion-graphic illustration on aged dark bronze and hemp scroll background, Han dynasty stone relief engraving lines mixed with cute stylized ancient totem icons, cinnabar red seal stamps, clean minimalist educational visual, 16:9 --ar 16:9`
+  `2D solemn motion-graphic illustration on aged dark bronze and hemp scroll background, Han dynasty stone relief engraving lines and dignified ancient totem icons, cinnabar red seal stamps, clean minimalist archival visual, no cute characters, 16:9 --ar 16:9`
 * **中文生图提示词后缀**：
-  `做旧黑青铜与古麻布底纹的2D扁平动态科普插画风，汉代画像石阴刻线条结合简笔Q版远古图腾造型，朱砂篆刻印章点缀，清晰留白构图，16:9横屏`
+  `做旧黑青铜与古麻布底纹的庄重二维动态图解，汉代画像石阴刻线条结合克制远古图腾，朱砂篆刻印章点缀，清晰留白构图，无 Q 版人物，16:9 横屏`
 
 ---
 
@@ -82,5 +83,5 @@
 
 * **正剧史诗配乐提示词**：
   `Ancient Chinese pre-Qin ritual music, cinematic epic score, deep bronze Bianzhong chimes, stone Qing percussion, solemn clay Xun flute, booming war Taiko-like Jian drums, deep throat-singing male shamanic chant, dark mysterious mythic atmosphere, slow monumental tempo, NO guzheng pop, NO modern electric guitar`
-* **神谱拆解局轻快配乐提示词**：
-  `Light playful rhythmic ancient Chinese percussion, wooden clappers, crisp bone flute melody, subtle pizzicato strings, inquisitive historical documentary background music, clean and upbeat without modern synths`
+* **神谱考辨配乐提示词**：
+  `Solemn restrained ancient Chinese documentary score, sparse stone Qing chimes, open Guqin strings, subtle bamboo and brush foley, measured historical reflection, no playful percussion, no upbeat witty mood, no modern synths`
