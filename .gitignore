@@ -23,10 +23,11 @@ desktop.ini
 *.prproj
 *.drp
 
-# Optional local large generated assets folders (uncomment or keep structured)
-episodes/**/assets/videos/
-episodes/**/assets/audio/
-episodes/**/assets/renders/
+# Optional local large generated assets folders (keep scripts/prompts/subtitles in Git; ignore per-episode working assets)
+episodes/**/assets/
+
+# Local AI workspace metadata
+.airoom/
 
 # Temporary / Scratch files
 *.tmp
