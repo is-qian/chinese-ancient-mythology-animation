@@ -82,9 +82,10 @@ chinese-ancient-mythology-animation/
 ├── 05_通用提示词库_Prompts.md             # Script, character, shot & music AI prompts
 ├── 06_单集制作与成片生成指南.md           # 5-stage episode production SOP
 ├── assets_ref/                          # Locked visual benchmark references
-│   ├── 漆画环境风格图.jpg               # Pure environment style reference (Style A lacquer epic, no Zhulong)
-│   ├── 漆画风格图_烛龙.jpg              # Lacquer environment reference featuring Zhulong (preserved)
-│   └── drama_3d_B_ref.jpg               # Main character drama (3D Route B photorealistic CGI)
+│   ├── 漆画环境风格图.jpg               # Pure environment style reference (Style A lacquer epic, sunless & no Zhulong)
+│   ├── 漆画风格图_烛龙.jpg              # Lacquer environment reference featuring Zhulong (synced to 04A design)
+│   ├── 3D环境风格图_混沌.jpg            # Pure 3D environment benchmark (sunless primordial chaos, no characters)
+│   └── drama_3d_B_ref.jpg               # Main character drama benchmark (3D Route B photorealistic CGI, updated trio & chaos backdrop)
 ├── characters/                          # Shared character vault across seasons (true-form A + humanoid B per character)
 └── episodes/                            # Dedicated folders for S01E01 ~ S01E08
 ```
