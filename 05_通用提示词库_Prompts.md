@@ -67,6 +67,29 @@ Restrained naturalistic screen acting with emotional self-control. Express the t
 
 按镜头选用相关句子，不必每次堆入整段。愤怒优先写“目光稳定、下颌短暂绷紧”，悲痛优先写“视线下垂、轻抿嘴唇、缓慢呼气”，震惊优先写“动作停住、短暂吸气、稍后重新聚焦”，威压优先写“静止、稳定注视、句间停顿”。宏伟史诗感交给场景尺度、人物调度、物理因果与声音空间，不交给高强度面部运动。
 
+### 5. 连续长镜头锚点（Seedance / 可灵 / 视频续写 / FLF2V）
+
+**中文词块 `P-CONT`**：
+
+```text
+单一不间断连续长镜头，严格承接首帧构图、焦距、光影、云流与空间布局，全镜仅保持一条平缓连贯的运镜轨迹与自然流畅的动作惯性。严禁硬切、严禁跳机位、严禁重置场景、严禁突兀推拉或急甩镜头、严禁闪白溶解与主体瞬移。
+```
+
+**English Prompt Anchor `P-CONT`**：
+
+```text
+Single unbroken continuous shot seamlessly extending from the exact first frame with locked lens focal length, lighting, cloud drift and spatial layout. Carry one smooth continuous camera vector and fluid organic motion momentum throughout the clip. Strictly one continuous take: NO hard cut, NO camera angle jump, NO scene reset, NO sudden zoom or whip-pan, NO flash or dissolve, NO teleporting subjects.
+```
+
+连续镜头书写与生成规则：
+1. “一镜到底”是成片视觉目标，不要求模型一次生成完整长镜；按模型稳定时长拆段，逐段以上一段尾帧或视频续写接力。
+2. 单条视频提示词禁止 `0–2s / 2–4s / 4–6s` 等多段式秒级切分；一段只写一条连贯动作链和一条运镜矢量。
+3. 后续段只写“延续首帧环境＋本段新增运镜与角色动作”，不重复堆砌大段环境设定，避免模型误判为新场景。
+4. 每处接缝检查前后各 `12` 帧的机位、焦距、速度、角色比例与位置、动作惯性、云流、光线和环境声；单镜本身漂亮但接缝不连续仍判不合格。
+5. 每 `2–3` 段设同构图清修锚点：基于实际尾帧去模糊、修正身份和材质，禁止改构图、机位、角色位置或光向。不得用模型缩放代替接近，不得用遮挡、闪白或溶解掩盖换景。
+6. 飞行神兽默认写 `tucked legs/talons, airborne soaring and effortless freeform vertical weaving`，身体与云面间保留空气间隙；无翼角色不得误加翅膀。禁止固定间距、同步扑翼和直线巡航造成僵硬平飞。
+7. 曲线运镜只沿同一前进轨迹平缓改变视角，不绕主体做轨道运动，不穿越人物或地形。真身与人形词块必须分离；状态转换镜分别声明首帧真身与尾帧人形，禁止同时拼入两套身体描述。
+
 ---
 
 ## 三、 角色设定图与三视图模板（“6 视图”双三视图标准）
