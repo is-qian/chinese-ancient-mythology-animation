@@ -85,7 +85,8 @@ chinese-ancient-mythology-animation/
 │   ├── 漆画环境风格图.jpg               # Pure environment style reference (Style A lacquer epic, sunless & no Zhulong)
 │   ├── 漆画风格图_烛龙.jpg              # Lacquer environment reference featuring Zhulong (synced to 04A design)
 │   ├── 3D环境风格图_混沌.jpg            # Pure 3D environment benchmark (sunless primordial chaos, no characters)
-│   └── drama_3d_B_ref.jpg               # Main character drama benchmark (3D Route B photorealistic CGI, updated trio & chaos backdrop)
+│   ├── 3D环境风格图_天地初开.jpg        # Pure 3D post-separation environment benchmark (first horizon, open sky & golden first dawn)
+│   └── drama_3d_B_ref.jpg               # Main character drama benchmark (3D Route B photorealistic CGI, updated trio & vast chaos backdrop)
 ├── characters/                          # Shared character vault across seasons (true-form A + humanoid B per character)
 └── episodes/                            # Dedicated folders for S01E01 ~ S01E08
 ```

@@ -36,8 +36,8 @@
 * **中文生图/视频提示词后缀（即梦 / 可灵 / 国产大模型）**：
   `动态二维厚涂电影级中国远古神话动画，融合战国漆画玄黑/朱砂/古金/石青高反差撞色与粗黑硬朗墨线厚涂光影；强三维空间纵深与多层视差运镜（前景描金朱砂祥云高速掠镜、中景神兽全动态奔袭振翅与风火霜雪气流轨迹、远景层叠玄黑山峦与翻涌云海），沉郁洪荒明暗层次与流畅穿云跟拍运镜（早期混沌严禁太阳、阳光与破云天光），16:9宽屏电影质感；严禁做成平面黑漆木板、严禁四周边框纹饰、严禁三视图站桩贴纸排排站、严禁静态徽章淡入，去仙侠风，无现代光滑美型网红脸，无文字`
 
-### 2. 正剧人物剧情与宏观奇观主画风锚点（3D 路线 B 已定版 · 人物同框基准 `assets_ref/drama_3d_B_ref.jpg` / 纯环境基准 `assets_ref/3D环境风格图_混沌.jpg`）
-* **适用范围**：【山海正剧】全部角色对白、面部微表情演技、近景交锋、连续动作戏，以及无人物写实混沌空镜与天地奇观（纯空镜优先喂 `assets_ref/3D环境风格图_混沌.jpg`，避免误串入角色）。
+### 2. 正剧人物剧情与宏观奇观主画风锚点（3D 路线 B 已定版 · 人物同框基准 `assets_ref/drama_3d_B_ref.jpg` / 纯环境基准 `assets_ref/3D环境风格图_混沌.jpg` 与 `assets_ref/3D环境风格图_天地初开.jpg`）
+* **适用范围**：【山海正剧】全部角色对白、面部微表情演技、近景交锋、连续动作戏，以及无人物写实混沌空镜与天地奇观（混沌未分前纯空镜喂 `assets_ref/3D环境风格图_混沌.jpg`，天地初开与第一昼纯空镜喂 `assets_ref/3D环境风格图_天地初开.jpg`，避免误串入角色）。
 * **English Prompt Suffix (MJ / Flux / Kling / Runway)**:
   `Photorealistic 16:9 3D CGI feature film still (Black Myth Wukong / high-end live-action VFX creature & character CGI quality), hyper-realistic skin pores and weathered textures, realistic windswept hair, primitive pre-Qin crimson-dyed raw hemp, stitched beast-hide armor and oxidized bronze ornaments, obsidian (#12100E), cinnabar red (#B83B2A), antique gold (#C89B3C) and indigo-azurite (#2B5B6C) palette, natural atmospheric scattering and volumetric fog, anamorphic lens depth of field, 8k octane PBR realism, NO xianxia silk robes, NO cartoon lines, NO text --ar 16:9`
 * **中文生图提示词后缀（即梦 / 可灵 / 国产大模型）**：
