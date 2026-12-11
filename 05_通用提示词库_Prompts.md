@@ -28,13 +28,13 @@
 
 在使用 Midjourney / Flux / 即梦 / 可灵 等工具生成画面时，按不同段落分工选用锚点词：
 
-### 1. 首尾动态漆画与宏观过场锚点（方案 A 已定版 · 基准图 `assets_ref/漆画风格图.jpg`）
+### 1. 首尾动态漆画与宏观过场锚点（方案 A 已定版 · 纯环境基准图 `assets_ref/漆画环境风格图.jpg` / 带烛龙参考 `assets_ref/漆画风格图_烛龙.jpg`）
 * **适用范围**：每集开篇【漆画引子】、时空大跨度过场、片尾承上启下悬念收尾（**不用于正剧日常人物对白戏与核心 3D 高潮**）。
-* **核心原则**：借战国漆画的**色卡、粗墨线与厚涂画风**搭出**有三维纵深、三层视差与全动态神兽表演的 2.5D/2D 流动神话电影**，严禁生成平面黑漆木板、装饰画框或静态贴片 PPT。
+* **核心原则**：借战国漆画的**色卡、粗墨线与厚涂画风**搭出**有三维纵深、三层视差与全动态神兽表演的 2.5D/2D 流动神话电影**，严禁生成平面黑漆木板、装饰画框或静态贴片 PPT；**早期混沌段落严禁出现太阳、阳光或破云天光**（光感仅来自神祇丹火/霜气、烛龙目华或矿物云雾明暗对比）。
 * **English Prompt Suffix (MJ / Flux / Runway / Kling / Seedance)**:
-  `Dynamic 2.5D Chinese mythological animated cinema rendered in Warring States lacquer palette and thick bold-ink painterly brushwork (NOT a flat lacquer board or static museum plaque), rich multi-layered parallax spatial depth with jagged obsidian mountain peaks (#12100E), rolling cinnabar-red (#B83B2A), antique-gold (#C89B3C) and azurite (#2B5B6C) cloud seas, sweeping foreground stylized clouds rushing past the lens, expressive full-body creature animation with dynamic wind fire and frost trails, dramatic volumetric chiaroscuro lighting, fluid cinematic tracking camera movement, 24fps, 16:9, NO flat black wooden board, NO decorative frame or border, NO static turnaround A-pose, NO pasted emblem cutout, NO slideshow fade-in, NO cute characters, NO xianxia, NO modern anime gloss, NO text --ar 16:9`
+  `Dynamic 2.5D Chinese mythological animated cinema rendered in Warring States lacquer palette and thick bold-ink painterly brushwork (NOT a flat lacquer board or static museum plaque), rich multi-layered parallax spatial depth with jagged obsidian mountain peaks (#12100E), rolling cinnabar-red (#B83B2A), antique-gold (#C89B3C) and azurite (#2B5B6C) cloud seas, sweeping foreground stylized clouds rushing past the lens, expressive full-body creature animation with dynamic wind fire and frost trails, brooding primordial chiaroscuro lighting (in pre-sun Chaos scenes: unbroken dark storm clouds overhead, NO sun, NO sunlight, NO sky sunbeams), fluid cinematic tracking camera movement, 24fps, 16:9, NO flat black wooden board, NO decorative frame or border, NO static turnaround A-pose, NO pasted emblem cutout, NO slideshow fade-in, NO cute characters, NO xianxia, NO modern anime gloss, NO text --ar 16:9`
 * **中文生图/视频提示词后缀（即梦 / 可灵 / 国产大模型）**：
-  `动态二维厚涂电影级中国远古神话动画，融合战国漆画玄黑/朱砂/古金/石青高反差撞色与粗黑硬朗墨线厚涂光影；强三维空间纵深与多层视差运镜（前景描金朱砂祥云高速掠镜、中景神兽全动态奔袭振翅与风火霜雪气流轨迹、远景层叠玄黑山峦与翻涌云海），强烈戏剧体光与流畅穿云跟拍运镜，16:9宽屏电影质感；严禁做成平面黑漆木板、严禁四周边框纹饰、严禁三视图站桩贴纸排排站、严禁静态徽章淡入，去仙侠风，无现代光滑美型网红脸，无文字`
+  `动态二维厚涂电影级中国远古神话动画，融合战国漆画玄黑/朱砂/古金/石青高反差撞色与粗黑硬朗墨线厚涂光影；强三维空间纵深与多层视差运镜（前景描金朱砂祥云高速掠镜、中景神兽全动态奔袭振翅与风火霜雪气流轨迹、远景层叠玄黑山峦与翻涌云海），沉郁洪荒明暗层次与流畅穿云跟拍运镜（早期混沌严禁太阳、阳光与破云天光），16:9宽屏电影质感；严禁做成平面黑漆木板、严禁四周边框纹饰、严禁三视图站桩贴纸排排站、严禁静态徽章淡入，去仙侠风，无现代光滑美型网红脸，无文字`
 
 ### 2. 正剧人物剧情主画风锚点（3D 路线 B 已定版 · 基准图 `assets_ref/drama_3d_B_ref.jpg`）
 * **适用范围**：【山海正剧】全部角色对白、面部微表情演技、近景交锋与连续动作戏。
